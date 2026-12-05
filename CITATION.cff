@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you reference this case study, please cite it as below."
+title: "Patient-Controlled Access to Encrypted Medical Records: A Case Study"
+type: generic
+authors:
+  - family-names: "Babbar"
+    given-names: "Urvashi"
+date-released: "2026-12-05"
+url: "https://github.com/UrvashiB/patient-controlled-emr-case-study"
+abstract: "Documentation of the design, trade-offs, and lessons from an MS project on patient-controlled access to encrypted electronic medical records."
+keywords:
+  - healthcare security
+  - electronic medical records
+  - access control
+  - applied cryptography
